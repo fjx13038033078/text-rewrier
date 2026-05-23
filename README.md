@@ -28,6 +28,7 @@
 把以下文件手动放到本目录或子目录：
 
 - `qwen3-rewriter-20260511-0338-Q4_K_M.gguf`
+  `https://huggingface.co/skskk/text-rewriter/tree/main`
 - `llama-server.exe`
 
 然后重新双击 `start.bat`。
